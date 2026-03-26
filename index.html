@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AM Skills</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo"><img src="img/logo.png" alt="" /></div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li class="dropdown">
+          <a href="#" class="dropbtn">Category</a>
+          <ul class="dropdown-content">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+            <li><a href="#">UI/UX Design</a></li>
+            <li><a href="#">Data Science</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#about" id="about-link">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+        <li><a class="back_col" href="src/sign-up.html">Sign Up</a></li>
+        <li><a class="back_col" href="src/sign-in.html">Sign In</a></li>
+        <li>
+          <a href="profile//profile.html" class="nav-icon profile-link"
+            ><i class="fas fa-user"></i
+          ></a>
+        </li>
+        <div class="search-box">
+          <input
+            class="input"
+            type="text"
+            placeholder="Search courses..."
+            id="search-input"
+          />
+          <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+      </ul>
+      <div class="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">New Courses Available</span>
+        <h1 class="focus-in-contract-bck">
+          Master Your Future <br />
+          <span class="focus-in-contract-bck">With Zcode</span>
+        </h1>
+        <lottie-player
+          src="https://assets7.lottiefiles.com/packages/lf20_1pxqjqps.json"
+          background="transparent"
+          speed="1"
+          style="width: 300px; height: 300px"
+          loop
+          autoplay
+        >
+        </lottie-player>
+        <script
+          src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.3/dist/dotlottie-wc.js"
+          type="module"
+        ></script>
+        <dotlottie-wc
+          class="dot"
+          src="https://lottie.host/4d050f56-95c4-4e65-8113-848ce32fceaf/VDwbrgt4BQ.lottie"
+          style="width: 150px; height: 150px"
+          autoplay
+          loop
+        ></dotlottie-wc>
+        <p>
+          Unlock your potential with expert-led online courses in Coding,
+          Design, and Digital Marketing. <br />
+          Start your journey today
+        </p>
+        <div class="hero-btns">
+          <a href="#courses" class="btn-primary">Explore Courses</a>
+          <a href="#" class="btn-secondary">Watch Demo</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><strong>1k+ </strong>Students</div>
+          <div class="stat-item"><strong>120+ </strong>Courses</div>
+          <div class="stat-item"><strong>100+ </strong>Teachers</div>
+          <div class="stat-item"><strong>3.1/5 </strong>Rating</div>
+        </div>
+      </div>
+      <div class="about-div" id="about-div" style="display: none">
+        <h2 id="about">About Us</h2>
+        <p>
+          At AM SKILLS, we are dedicated to empowering individuals with the
+          skills they need to succeed in the digital age. Our mission is to
+          provide high-quality, accessible education that helps learners achieve
+          their career goals and unlock their full potential.
+          <br />
+          We offer a wide range of courses in web development, mobile app
+          development, UI/UX design, data science, and more. Our expert
+          instructors are industry professionals who bring real-world experience
+          to the classroom, ensuring that our students receive practical,
+          up-to-date knowledge that can be applied immediately in their careers.
+          <br />
+          Whether you're a beginner looking to start a new career or a
+          professional seeking to upskill, AM SKILLS has something for everyone.
+          Join our community of learners today and take the first step towards
+          mastering your future with AM SKILLS.
+        </p>
+        <a href="#" id="close-btn" onclick="closeAbout()">Close</a>
+      </div>
+    </section>
+
+    <!-- Sections -->
+    <section class="courses" id="courses">
+      <div class="courses-container">
+        <h2>Popular Courses</h2>
+        <div class="courses-grid">
+          <div class="course-card">
+            <h3>Web Development</h3>
+            <p>Learn HTML, CSS, and JavaScript</p>
+            <p>Rate <span>5</span></p>
+            <span class="price">$49.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Mobile Apps</h3>
+            <p>Build iOS and Android apps</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$59.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>UI/UX Design</h3>
+            <p>Master modern design principles</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$39.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Data Science</h3>
+            <p>Analyze data with Python</p>
+            <p>Rate <span>2.5</span></p>
+
+            <span class="price">$69.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Advanced JavaScript</h3>
+            <p>Deep dive into modern JS</p>
+            <p>Rate <span>4.5</span></p>
+            <span class="price">$54.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+          <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Protect systems and networks</p>
+            <p>Rate <span>2.5</span></p>
+            <span class="price">$64.99</span>
+            <button class="btn-enroll">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>About AM SKILLS</h3>
+          <p>
+            Learn from industry experts and advance your career with our
+            comprehensive online courses.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Mobile Apps</a></li>
+            <li><a href="#">UI/UX Design</a></li>
+            <li><a href="#">Data Science</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 AM SKILLS. All rights reserved.</p>
+        <p>Created by Zcode</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
